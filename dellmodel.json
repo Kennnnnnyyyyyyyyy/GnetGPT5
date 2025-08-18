@@ -1,0 +1,83 @@
+{
+    "Dell Laptops": {
+      "Latitude": {
+        "prefix": "L",
+        "description": "Business ultrabooks (14″, 15″…)",
+        "examples": ["L3420", "L3440", "L5520"]
+      },
+      "Inspiron": {
+        "prefix": "I",
+        "description": "Mainstream consumer notebooks",
+        "examples": ["I3542", "I3593", "I3590"]
+      },
+      "Vostro Laptop": {
+        "prefix": "V",
+        "description": "Small-business notebooks",
+        "examples": ["V3446", "V3580", "V5490"]
+      },
+      "XPS": {
+        "prefix": "XPS",
+        "description": "Premium consumer laptops",
+        "examples": ["XPS13", "XPS15", "XPS17"]
+      },
+      "Mobile Workstation": {
+        "prefix": "MW",
+        "description": "Precision-class mobile workstations",
+        "examples": ["MW3420", "MW5540", "MW7320"]
+      }
+    },
+    "Dell All-in-One": {
+      "Inspiron AIO": {
+        "marker": "AIO",
+        "description": "Inspiron All-in-One desktops",
+        "examples": ["AIO 5430", "AIO 3280", "AIO 3490"]
+      },
+      "OptiPlex AIO": {
+        "marker": "AIO",
+        "description": "OptiPlex All-in-One series",
+        "examples": ["3277 AIO", "3280 AIO", "5480 AIO"]
+      }
+    },
+    "Dell Desktops": {
+      "OptiPlex Tower": {
+        "suffix": "TWR",
+        "description": "Tower form factor",
+        "examples": ["3060 TWR", "5070 TWR", "7080 TWR"]
+      },
+      "OptiPlex SFF": {
+        "suffix": "SFF",
+        "description": "Small form factor",
+        "examples": ["3060 SFF", "5080 SFF", "7080 SFF"]
+      },
+      "OptiPlex Micro": {
+        "suffix": "MICRO",
+        "description": "Ultra-small desktops",
+        "examples": ["3060 MICRO", "5070 MICRO", "7080 MICRO"]
+      },
+      "OptiPlex Desktop": {
+        "suffix": "MT",
+        "description": "Small form factor",
+        "examples": ["7020 MT", "3000 MT", "7020 MT PLUS"]
+      },
+      "Vostro Desktop": {
+        "prefix": "V",
+        "description": "Small-business desktops",
+        "examples": ["V3030 SFF", "V3710 SFF"]
+      },
+      "Precision Tower": {
+        "prefix": "T",
+        "description": "High-end workstation towers",
+        "examples": ["T3620", "T5820", "T7920"]
+      },
+      "Precision Rack": {
+        "prefix": "R",
+        "description": "Rack-mount workstations",
+        "examples": ["R240", "R440", "R740"]
+      },
+      "Precision Modular": {
+        "prefix": "C",
+        "description": "Modular blade workstations",
+        "examples": ["C4130", "C6320", "C6520"]
+      }
+    }
+  }

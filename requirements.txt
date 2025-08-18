@@ -1,0 +1,11 @@
+langchain
+openai
+pandas
+chromadb
+python-dotenv
+flask
+flask-cors
+langchain-groq
+langchain-community
+unstructured[xlsx]
+sentence-transformers
